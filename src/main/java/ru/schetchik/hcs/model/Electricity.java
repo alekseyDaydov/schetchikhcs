@@ -2,6 +2,8 @@ package ru.schetchik.hcs.model;
 
 import lombok.Data;
 
+import java.sql.Timestamp;
+
 /**
  * Класс в котором описаны данные по ведению Электроэнергии
  * id -лицевой счет
@@ -14,6 +16,10 @@ import lombok.Data;
  * costT1 - стоимсоть в месяц электроэнергии по Т1
  * costT2 - стоимсоть в месяц электроэнергии по Т2
  * costT3 - стоимсоть в месяц электроэнергии по Т3
+ * reaData - дата снятия показаний
+ * createDate - дата создания документа
+ * timeData - метка времени (дата + время) сздания записи
+ * user - пользователь, создавший запись
  */
 
 @Data
@@ -35,4 +41,9 @@ public class Electricity {
     private Float costT1;
     private Float costT2;
     private Float costT3;
+
+    // дата снятия показаний
+    private Data readData;
+    private Timestamp timeData;
+    private String user;
 }
