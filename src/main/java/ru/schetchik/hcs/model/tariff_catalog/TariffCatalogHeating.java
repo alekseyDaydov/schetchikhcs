@@ -1,4 +1,4 @@
-package ru.schetchik.hcs.model.tariff_guide;
+package ru.schetchik.hcs.model.tariff_catalog;
 
 public class TariffCatalogHeating {
 }
