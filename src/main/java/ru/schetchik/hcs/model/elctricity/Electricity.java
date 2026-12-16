@@ -1,11 +1,13 @@
-package ru.schetchik.hcs.model;
+package ru.schetchik.hcs.model.elctricity;
 
+import jakarta.persistence.*;
 import lombok.Data;
+import lombok.EqualsAndHashCode;
 
 import java.sql.Timestamp;
 
 /**
- * Класс в котором описаны данные по ведению Электроэнергии
+ * Общий класс в котором описаны общие данные по ведению Электроэнергии
  * id -лицевой счет
  * indicationT1 - показания по Т1
  * indicationT2 - показания по T2
@@ -21,29 +23,20 @@ import java.sql.Timestamp;
  * timeData - метка времени (дата + время) сздания записи
  * user - пользователь, создавший запись
  */
-
+@Entity
+@Table(name = "electricity")
+@DiscriminatorColumn(name = "type", discriminatorType = DiscriminatorType.INTEGER)
 @Data
+@EqualsAndHashCode(callSuper = false)
+
 public class Electricity {
     // лицевой счет
+    @Id
     private Integer id;
 
-    // показания
-    private Float indicationT1;
-    private Float indicationT2;
-    private Float indicationT3;
-
-    // расход в месяц
-    private Float consumptionT1;
-    private Float consumptionT2;
-    private Float consumptionT3;
-
-    // цена за месяц
-    private Float costT1;
-    private Float costT2;
-    private Float costT3;
 
     // дата снятия показаний
-    private Data readData;
+    private char readData;
     private Timestamp timeData;
-    private String user;
+    private String userCreate;
 }
