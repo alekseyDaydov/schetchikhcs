@@ -32,7 +32,7 @@ import java.sql.Timestamp;
 public class Electricity {
     // лицевой счет
     @Id
-    private Integer id;
+    private Long id;
 
 
     // дата снятия показаний
