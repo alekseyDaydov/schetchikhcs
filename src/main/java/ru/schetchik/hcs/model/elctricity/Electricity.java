@@ -5,6 +5,7 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 
 import java.sql.Timestamp;
+import java.time.LocalDate;
 
 /**
  * Общий класс в котором описаны общие данные по ведению Электроэнергии
@@ -36,7 +37,7 @@ public class Electricity {
 
 
     // дата снятия показаний
-    private char readData;
+    private LocalDate readData;
     private Timestamp timeData;
     private String userCreate;
 }
