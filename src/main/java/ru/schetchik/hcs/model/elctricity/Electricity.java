@@ -30,7 +30,7 @@ import java.time.LocalDate;
 @Data
 @EqualsAndHashCode(callSuper = false)
 
-public class Electricity {
+public abstract class Electricity {
     // лицевой счет
     @Id
     private Long id;
